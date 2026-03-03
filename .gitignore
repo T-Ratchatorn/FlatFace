@@ -1,0 +1,13 @@
+data/
+output/
+results/
+.ipynb_checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.log
+*.csv
+
+.env
+
+_*
