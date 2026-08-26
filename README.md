@@ -6,7 +6,7 @@ FlatFace is a training framework that improves margin-based face recognition (FR
 The framework is designed to be modular and compatible with popular FR heads such as ArcFace and AdaFace, enabling improved open-set performance without modifying the core margin-based formulation.
 
 The paper has been accepted and presented at Electronic Imaging 2026 (EI2026)
-Project Page: http://www.vip.sc.e.titech.ac.jp/proj/AACE/AACE.html  
+Project Page: https://www.vip.sc.e.titech.ac.jp/proj/AACE/AACE.html  
 
 ## Training
 Use one of these commands to train a model.  
